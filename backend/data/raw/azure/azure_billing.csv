@@ -1,0 +1,721 @@
+UsageDate,SubscriptionId,ServiceName,ResourceId,Region,Quantity,Cost,Currency
+2026-09-13,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.01,1534.3,INR
+2026-09-13,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.17,1385.14,INR
+2026-09-13,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,109.34,436.6,INR
+2026-09-13,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,86.63,278.06,INR
+2026-09-13,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.51,1135.4,INR
+2026-09-13,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,45492.05,241.68,INR
+2026-09-13,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,113.0,207.02,INR
+2026-09-13,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,229.35,381.75,INR
+2026-09-14,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.22,1721.95,INR
+2026-09-14,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.15,1506.38,INR
+2026-09-14,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,108.43,401.98,INR
+2026-09-14,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,75.97,355.12,INR
+2026-09-14,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,23.05,1020.44,INR
+2026-09-14,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53649.62,312.72,INR
+2026-09-14,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,96.6,268.41,INR
+2026-09-14,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,199.77,434.0,INR
+2026-09-15,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,27.06,1698.74,INR
+2026-09-15,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.81,1408.1,INR
+2026-09-15,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,87.37,448.61,INR
+2026-09-15,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,87.74,329.84,INR
+2026-09-15,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.71,1165.69,INR
+2026-09-15,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,52413.79,244.73,INR
+2026-09-15,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,103.08,226.07,INR
+2026-09-15,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,211.39,371.58,INR
+2026-09-16,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.7,1624.29,INR
+2026-09-16,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.12,1555.42,INR
+2026-09-16,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,93.24,482.77,INR
+2026-09-16,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,90.75,366.08,INR
+2026-09-16,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.99,1003.39,INR
+2026-09-16,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,54516.44,268.52,INR
+2026-09-16,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,113.58,252.92,INR
+2026-09-16,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,206.45,339.28,INR
+2026-09-17,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.65,1843.47,INR
+2026-09-17,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.67,1218.24,INR
+2026-09-17,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,96.49,403.16,INR
+2026-09-17,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,82.52,326.46,INR
+2026-09-17,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,27.23,1211.78,INR
+2026-09-17,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53946.27,269.25,INR
+2026-09-17,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,100.88,245.32,INR
+2026-09-17,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,208.97,368.38,INR
+2026-09-18,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.22,1572.3,INR
+2026-09-18,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.99,1498.98,INR
+2026-09-18,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,101.85,405.76,INR
+2026-09-18,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,74.25,297.13,INR
+2026-09-18,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,27.57,1131.46,INR
+2026-09-18,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,56247.18,261.99,INR
+2026-09-18,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,88.68,239.37,INR
+2026-09-18,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,197.12,420.22,INR
+2026-09-19,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.6,1903.33,INR
+2026-09-19,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.09,1226.87,INR
+2026-09-19,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,94.59,463.54,INR
+2026-09-19,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,69.56,305.35,INR
+2026-09-19,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.82,1164.55,INR
+2026-09-19,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53177.14,309.51,INR
+2026-09-19,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,104.13,270.77,INR
+2026-09-19,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,200.53,413.48,INR
+2026-09-20,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.85,1506.89,INR
+2026-09-20,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.74,1248.33,INR
+2026-09-20,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,101.62,360.31,INR
+2026-09-20,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,87.29,307.42,INR
+2026-09-20,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.81,1167.82,INR
+2026-09-20,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,47139.36,245.24,INR
+2026-09-20,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,106.57,275.97,INR
+2026-09-20,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,216.15,382.93,INR
+2026-09-21,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.93,1864.9,INR
+2026-09-21,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.85,1598.4,INR
+2026-09-21,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,105.4,413.7,INR
+2026-09-21,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,89.07,305.07,INR
+2026-09-21,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.01,1246.69,INR
+2026-09-21,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,56993.97,253.28,INR
+2026-09-21,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,112.32,235.15,INR
+2026-09-21,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,177.45,329.32,INR
+2026-09-22,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.59,1523.04,INR
+2026-09-22,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.26,1325.52,INR
+2026-09-22,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,113.23,400.6,INR
+2026-09-22,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,88.3,357.91,INR
+2026-09-22,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.97,1063.96,INR
+2026-09-22,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,44377.55,284.27,INR
+2026-09-22,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,101.0,225.8,INR
+2026-09-22,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,180.12,380.29,INR
+2026-09-23,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.51,1925.22,INR
+2026-09-23,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.32,1466.67,INR
+2026-09-23,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,110.28,433.25,INR
+2026-09-23,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,87.81,326.11,INR
+2026-09-23,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.73,987.29,INR
+2026-09-23,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,51151.57,291.88,INR
+2026-09-23,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,108.01,250.88,INR
+2026-09-23,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,208.34,370.49,INR
+2026-09-24,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.92,1699.0,INR
+2026-09-24,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.74,1311.66,INR
+2026-09-24,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,109.14,417.85,INR
+2026-09-24,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,75.14,337.76,INR
+2026-09-24,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.83,1002.68,INR
+2026-09-24,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49763.77,274.93,INR
+2026-09-24,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,103.2,218.69,INR
+2026-09-24,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,213.1,358.63,INR
+2026-09-25,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.6,1819.44,INR
+2026-09-25,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.78,1599.66,INR
+2026-09-25,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,101.85,403.69,INR
+2026-09-25,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,79.2,302.64,INR
+2026-09-25,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.19,1069.78,INR
+2026-09-25,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46853.18,246.13,INR
+2026-09-25,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,103.46,231.66,INR
+2026-09-25,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,221.92,351.3,INR
+2026-09-26,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.76,1526.45,INR
+2026-09-26,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.88,1432.63,INR
+2026-09-26,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,99.95,453.15,INR
+2026-09-26,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,79.97,321.41,INR
+2026-09-26,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.57,1083.95,INR
+2026-09-26,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,50081.67,317.4,INR
+2026-09-26,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,91.45,273.6,INR
+2026-09-26,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,173.03,363.23,INR
+2026-09-27,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.75,1697.4,INR
+2026-09-27,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.82,1464.79,INR
+2026-09-27,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,110.42,424.62,INR
+2026-09-27,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,89.18,313.37,INR
+2026-09-27,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.9,1228.49,INR
+2026-09-27,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,48508.72,268.74,INR
+2026-09-27,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,90.84,245.06,INR
+2026-09-27,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,174.41,386.07,INR
+2026-09-28,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.9,1702.17,INR
+2026-09-28,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.93,1307.48,INR
+2026-09-28,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,88.56,442.73,INR
+2026-09-28,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,77.45,365.61,INR
+2026-09-28,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.84,1251.74,INR
+2026-09-28,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53824.48,316.87,INR
+2026-09-28,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,100.27,218.33,INR
+2026-09-28,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,172.72,380.01,INR
+2026-09-29,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.8,1514.89,INR
+2026-09-29,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.74,1388.97,INR
+2026-09-29,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,100.47,433.39,INR
+2026-09-29,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,82.71,303.48,INR
+2026-09-29,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,27.53,1033.56,INR
+2026-09-29,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46988.52,300.1,INR
+2026-09-29,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,109.85,228.22,INR
+2026-09-29,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,212.52,383.69,INR
+2026-09-30,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.27,1597.89,INR
+2026-09-30,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.04,1344.71,INR
+2026-09-30,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,102.51,480.47,INR
+2026-09-30,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,85.41,348.49,INR
+2026-09-30,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.59,1214.88,INR
+2026-09-30,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,57006.06,277.87,INR
+2026-09-30,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,108.28,260.37,INR
+2026-09-30,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,213.28,388.85,INR
+2026-10-01,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.63,1742.6,INR
+2026-10-01,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.72,1454.19,INR
+2026-10-01,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,89.43,462.99,INR
+2026-10-01,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,68.76,337.35,INR
+2026-10-01,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.19,1304.63,INR
+2026-10-01,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,47205.39,239.59,INR
+2026-10-01,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,105.72,214.9,INR
+2026-10-01,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,216.5,369.78,INR
+2026-10-02,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.68,1914.47,INR
+2026-10-02,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.37,1499.05,INR
+2026-10-02,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,91.22,374.4,INR
+2026-10-02,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,83.89,303.2,INR
+2026-10-02,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.66,1158.79,INR
+2026-10-02,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,56181.86,252.55,INR
+2026-10-02,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,95.63,228.65,INR
+2026-10-02,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,213.26,411.01,INR
+2026-10-03,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.39,1773.09,INR
+2026-10-03,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.15,1446.23,INR
+2026-10-03,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,101.74,388.06,INR
+2026-10-03,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,91.35,293.59,INR
+2026-10-03,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.48,1080.18,INR
+2026-10-03,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53074.82,255.41,INR
+2026-10-03,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,95.46,226.83,INR
+2026-10-03,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,217.72,429.44,INR
+2026-10-04,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.28,1584.46,INR
+2026-10-04,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.28,1474.18,INR
+2026-10-04,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,109.55,480.5,INR
+2026-10-04,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,87.31,363.64,INR
+2026-10-04,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.47,1077.71,INR
+2026-10-04,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,47695.45,297.99,INR
+2026-10-04,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,92.69,235.85,INR
+2026-10-04,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,182.12,377.62,INR
+2026-10-05,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,27.12,1719.67,INR
+2026-10-05,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.82,1482.39,INR
+2026-10-05,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,102.6,434.58,INR
+2026-10-05,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.08,295.28,INR
+2026-10-05,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.99,1160.71,INR
+2026-10-05,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,48699.52,242.41,INR
+2026-10-05,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,88.02,255.65,INR
+2026-10-05,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,170.31,410.87,INR
+2026-10-06,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,27.09,1725.68,INR
+2026-10-06,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.61,1360.9,INR
+2026-10-06,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,99.32,467.68,INR
+2026-10-06,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,91.13,291.15,INR
+2026-10-06,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.05,1088.3,INR
+2026-10-06,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,43841.91,314.27,INR
+2026-10-06,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,101.05,245.34,INR
+2026-10-06,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,226.2,405.44,INR
+2026-10-07,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.66,1910.75,INR
+2026-10-07,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.05,1560.54,INR
+2026-10-07,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,114.92,472.87,INR
+2026-10-07,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,79.89,310.11,INR
+2026-10-07,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,27.33,1300.63,INR
+2026-10-07,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,55651.15,315.79,INR
+2026-10-07,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,102.04,204.67,INR
+2026-10-07,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,228.98,335.23,INR
+2026-10-08,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,27.52,1590.13,INR
+2026-10-08,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.96,1418.19,INR
+2026-10-08,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,110.53,475.26,INR
+2026-10-08,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,72.63,316.93,INR
+2026-10-08,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.57,1016.36,INR
+2026-10-08,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46358.97,276.55,INR
+2026-10-08,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,107.1,217.41,INR
+2026-10-08,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,204.07,413.15,INR
+2026-10-09,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.66,1831.21,INR
+2026-10-09,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.38,1549.58,INR
+2026-10-09,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,100.46,461.2,INR
+2026-10-09,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.06,280.33,INR
+2026-10-09,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.41,1041.25,INR
+2026-10-09,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46220.71,265.18,INR
+2026-10-09,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,92.07,222.78,INR
+2026-10-09,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,227.24,408.93,INR
+2026-10-10,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.6,1598.99,INR
+2026-10-10,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.92,1194.8,INR
+2026-10-10,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,86.86,444.29,INR
+2026-10-10,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,75.36,283.35,INR
+2026-10-10,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.02,1117.37,INR
+2026-10-10,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53053.36,313.19,INR
+2026-10-10,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,88.52,226.39,INR
+2026-10-10,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,187.7,427.44,INR
+2026-10-11,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.98,1758.46,INR
+2026-10-11,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.92,1246.1,INR
+2026-10-11,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,103.17,451.21,INR
+2026-10-11,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,81.18,311.92,INR
+2026-10-11,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.27,1139.94,INR
+2026-10-11,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,45776.17,293.78,INR
+2026-10-11,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,107.64,221.82,INR
+2026-10-11,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,174.91,422.54,INR
+2026-10-12,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.47,1672.84,INR
+2026-10-12,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.39,1222.8,INR
+2026-10-12,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,101.43,364.78,INR
+2026-10-12,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,81.74,320.53,INR
+2026-10-12,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.76,1029.2,INR
+2026-10-12,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,44243.6,281.71,INR
+2026-10-12,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,102.49,218.79,INR
+2026-10-12,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,200.62,333.37,INR
+2026-10-13,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.66,1857.43,INR
+2026-10-13,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.74,1405.56,INR
+2026-10-13,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,98.87,364.27,INR
+2026-10-13,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,85.36,349.46,INR
+2026-10-13,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.28,1114.1,INR
+2026-10-13,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,51174.67,300.65,INR
+2026-10-13,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,95.34,207.26,INR
+2026-10-13,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,229.65,330.27,INR
+2026-10-14,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.9,1921.64,INR
+2026-10-14,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.19,1582.19,INR
+2026-10-14,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,108.07,408.52,INR
+2026-10-14,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,91.48,345.52,INR
+2026-10-14,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,23.43,1200.33,INR
+2026-10-14,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,48237.19,321.4,INR
+2026-10-14,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,112.2,266.61,INR
+2026-10-14,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,210.96,365.82,INR
+2026-10-15,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.28,1782.51,INR
+2026-10-15,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.09,1464.48,INR
+2026-10-15,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,101.12,379.49,INR
+2026-10-15,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,85.47,322.77,INR
+2026-10-15,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.43,1054.33,INR
+2026-10-15,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46975.44,239.91,INR
+2026-10-15,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,101.33,252.49,INR
+2026-10-15,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,219.4,383.64,INR
+2026-10-16,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.89,1571.23,INR
+2026-10-16,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.62,1305.77,INR
+2026-10-16,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,88.39,448.35,INR
+2026-10-16,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,78.06,349.71,INR
+2026-10-16,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.76,1241.79,INR
+2026-10-16,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,45591.22,239.31,INR
+2026-10-16,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,86.01,211.26,INR
+2026-10-16,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,212.2,391.15,INR
+2026-10-17,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.73,1469.82,INR
+2026-10-17,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.41,1358.95,INR
+2026-10-17,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,110.91,384.38,INR
+2026-10-17,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,80.09,277.42,INR
+2026-10-17,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.27,1077.3,INR
+2026-10-17,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,47283.56,299.45,INR
+2026-10-17,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,105.18,247.05,INR
+2026-10-17,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,188.11,359.56,INR
+2026-10-18,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.15,1518.06,INR
+2026-10-18,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.8,1282.84,INR
+2026-10-18,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,113.46,364.68,INR
+2026-10-18,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,89.88,356.45,INR
+2026-10-18,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,23.48,1193.47,INR
+2026-10-18,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,57084.35,279.63,INR
+2026-10-18,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,105.14,271.79,INR
+2026-10-18,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,189.12,412.58,INR
+2026-10-19,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.47,1657.33,INR
+2026-10-19,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.53,1348.11,INR
+2026-10-19,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,110.48,416.66,INR
+2026-10-19,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.98,300.87,INR
+2026-10-19,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.99,1255.49,INR
+2026-10-19,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,57016.79,285.24,INR
+2026-10-19,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,89.02,244.12,INR
+2026-10-19,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,182.2,350.69,INR
+2026-10-20,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,27.04,1774.82,INR
+2026-10-20,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.55,1545.8,INR
+2026-10-20,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,90.71,448.3,INR
+2026-10-20,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.17,297.77,INR
+2026-10-20,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.69,1185.51,INR
+2026-10-20,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53925.45,253.81,INR
+2026-10-20,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,101.77,256.15,INR
+2026-10-20,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,222.17,377.65,INR
+2026-10-21,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,27.29,1614.81,INR
+2026-10-21,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.62,1196.44,INR
+2026-10-21,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,88.52,478.22,INR
+2026-10-21,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,79.49,367.96,INR
+2026-10-21,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.75,1061.19,INR
+2026-10-21,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,56226.9,255.18,INR
+2026-10-21,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,108.27,243.75,INR
+2026-10-21,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,202.02,366.4,INR
+2026-10-22,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.28,1628.22,INR
+2026-10-22,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.98,1405.38,INR
+2026-10-22,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,114.44,369.42,INR
+2026-10-22,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,88.15,317.07,INR
+2026-10-22,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,23.07,1292.94,INR
+2026-10-22,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,50937.87,272.77,INR
+2026-10-22,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,89.38,219.93,INR
+2026-10-22,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,226.09,352.73,INR
+2026-10-23,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.41,1740.36,INR
+2026-10-23,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.98,1254.01,INR
+2026-10-23,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,110.0,404.86,INR
+2026-10-23,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,83.71,319.93,INR
+2026-10-23,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.25,1213.77,INR
+2026-10-23,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,56997.62,307.01,INR
+2026-10-23,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,99.72,250.2,INR
+2026-10-23,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,217.7,342.18,INR
+2026-10-24,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.59,1531.33,INR
+2026-10-24,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.5,1395.09,INR
+2026-10-24,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,104.25,425.31,INR
+2026-10-24,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,68.81,277.64,INR
+2026-10-24,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,27.21,1269.61,INR
+2026-10-24,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53965.08,294.13,INR
+2026-10-24,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,110.28,233.69,INR
+2026-10-24,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,212.43,349.38,INR
+2026-10-25,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.04,1449.66,INR
+2026-10-25,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.71,1346.74,INR
+2026-10-25,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,103.5,441.01,INR
+2026-10-25,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,79.71,318.39,INR
+2026-10-25,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.37,979.78,INR
+2026-10-25,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,50441.26,239.0,INR
+2026-10-25,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,114.32,223.78,INR
+2026-10-25,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,218.79,324.95,INR
+2026-10-26,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.2,1788.76,INR
+2026-10-26,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.64,1572.1,INR
+2026-10-26,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,89.47,369.14,INR
+2026-10-26,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,80.63,290.43,INR
+2026-10-26,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.32,1258.75,INR
+2026-10-26,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,48095.77,271.34,INR
+2026-10-26,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,101.95,233.23,INR
+2026-10-26,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,183.55,435.89,INR
+2026-10-27,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.5,1793.86,INR
+2026-10-27,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.15,1464.57,INR
+2026-10-27,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,87.81,452.71,INR
+2026-10-27,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,81.26,308.41,INR
+2026-10-27,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.47,996.86,INR
+2026-10-27,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49997.88,252.4,INR
+2026-10-27,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,108.53,235.24,INR
+2026-10-27,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,221.48,387.51,INR
+2026-10-28,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.2,1493.63,INR
+2026-10-28,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.27,1207.87,INR
+2026-10-28,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,111.63,466.38,INR
+2026-10-28,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,69.12,317.65,INR
+2026-10-28,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,27.06,1003.15,INR
+2026-10-28,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,50952.65,313.54,INR
+2026-10-28,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,112.86,206.37,INR
+2026-10-28,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,227.69,358.85,INR
+2026-10-29,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.82,1744.39,INR
+2026-10-29,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.39,1489.34,INR
+2026-10-29,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,89.87,366.69,INR
+2026-10-29,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,88.03,295.09,INR
+2026-10-29,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.85,1111.76,INR
+2026-10-29,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53834.14,265.87,INR
+2026-10-29,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,114.65,214.08,INR
+2026-10-29,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,200.05,405.55,INR
+2026-10-30,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.79,1941.9,INR
+2026-10-30,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.03,1373.58,INR
+2026-10-30,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,108.07,399.91,INR
+2026-10-30,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,77.52,363.67,INR
+2026-10-30,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.61,1244.38,INR
+2026-10-30,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,57388.79,260.96,INR
+2026-10-30,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,95.67,239.32,INR
+2026-10-30,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,195.91,430.29,INR
+2026-10-31,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.16,1791.64,INR
+2026-10-31,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.71,1225.99,INR
+2026-10-31,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,106.39,457.55,INR
+2026-10-31,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,71.7,279.88,INR
+2026-10-31,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.96,1223.03,INR
+2026-10-31,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,47250.17,300.13,INR
+2026-10-31,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,85.16,211.67,INR
+2026-10-31,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,191.6,358.14,INR
+2026-11-01,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.35,1582.58,INR
+2026-11-01,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.69,1268.7,INR
+2026-11-01,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,97.24,426.9,INR
+2026-11-01,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,76.49,274.52,INR
+2026-11-01,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.71,1009.61,INR
+2026-11-01,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,48278.57,265.25,INR
+2026-11-01,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,96.63,225.01,INR
+2026-11-01,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,224.07,332.66,INR
+2026-11-02,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,27.44,1906.66,INR
+2026-11-02,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.02,1430.22,INR
+2026-11-02,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,89.17,404.97,INR
+2026-11-02,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,79.83,300.91,INR
+2026-11-02,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,23.53,999.33,INR
+2026-11-02,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49763.47,273.37,INR
+2026-11-02,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,92.55,209.54,INR
+2026-11-02,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,207.5,351.11,INR
+2026-11-03,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.81,1747.84,INR
+2026-11-03,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.83,1234.93,INR
+2026-11-03,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,94.97,476.55,INR
+2026-11-03,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,87.3,331.54,INR
+2026-11-03,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.81,1091.19,INR
+2026-11-03,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,55392.63,306.5,INR
+2026-11-03,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,89.08,274.14,INR
+2026-11-03,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,226.84,359.56,INR
+2026-11-04,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.66,1547.43,INR
+2026-11-04,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.81,1595.12,INR
+2026-11-04,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,105.85,393.72,INR
+2026-11-04,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,81.82,319.14,INR
+2026-11-04,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,23.11,1061.14,INR
+2026-11-04,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,48394.03,306.59,INR
+2026-11-04,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,101.92,212.2,INR
+2026-11-04,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,202.74,390.51,INR
+2026-11-05,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.36,1792.67,INR
+2026-11-05,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.77,1590.26,INR
+2026-11-05,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,98.15,446.25,INR
+2026-11-05,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.63,299.97,INR
+2026-11-05,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.13,1260.04,INR
+2026-11-05,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49989.55,272.37,INR
+2026-11-05,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,92.26,249.6,INR
+2026-11-05,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,212.91,398.09,INR
+2026-11-06,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.93,1847.43,INR
+2026-11-06,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.88,1606.09,INR
+2026-11-06,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,100.2,407.5,INR
+2026-11-06,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.6,360.36,INR
+2026-11-06,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.09,1165.06,INR
+2026-11-06,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,55932.52,268.2,INR
+2026-11-06,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,104.15,242.66,INR
+2026-11-06,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,216.14,332.69,INR
+2026-11-07,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.96,1780.38,INR
+2026-11-07,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.27,1461.74,INR
+2026-11-07,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,105.32,480.93,INR
+2026-11-07,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,86.06,310.36,INR
+2026-11-07,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,23.5,1310.67,INR
+2026-11-07,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46381.08,238.89,INR
+2026-11-07,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,100.56,240.77,INR
+2026-11-07,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,204.51,389.18,INR
+2026-11-08,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.22,1672.35,INR
+2026-11-08,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.53,1514.38,INR
+2026-11-08,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,95.35,420.06,INR
+2026-11-08,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,70.51,274.36,INR
+2026-11-08,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,27.32,1121.01,INR
+2026-11-08,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,56610.14,247.75,INR
+2026-11-08,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,94.36,214.2,INR
+2026-11-08,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,182.41,374.91,INR
+2026-11-09,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.83,1691.29,INR
+2026-11-09,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.18,1374.03,INR
+2026-11-09,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,94.01,397.18,INR
+2026-11-09,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,70.76,349.78,INR
+2026-11-09,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.07,1270.47,INR
+2026-11-09,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,44965.31,294.88,INR
+2026-11-09,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,92.32,274.84,INR
+2026-11-09,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,179.61,342.89,INR
+2026-11-10,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,27.3,1730.52,INR
+2026-11-10,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.43,1287.38,INR
+2026-11-10,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,104.21,380.24,INR
+2026-11-10,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,68.7,313.48,INR
+2026-11-10,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.82,1189.37,INR
+2026-11-10,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,48332.54,287.75,INR
+2026-11-10,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,91.17,254.74,INR
+2026-11-10,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,218.52,408.77,INR
+2026-11-11,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.13,1476.91,INR
+2026-11-11,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.12,1556.23,INR
+2026-11-11,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,98.73,398.07,INR
+2026-11-11,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,88.7,297.19,INR
+2026-11-11,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.0,1159.56,INR
+2026-11-11,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,51669.63,288.15,INR
+2026-11-11,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,95.44,246.26,INR
+2026-11-11,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,207.04,419.39,INR
+2026-11-12,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.48,1860.01,INR
+2026-11-12,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.69,1314.93,INR
+2026-11-12,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,89.02,367.68,INR
+2026-11-12,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,75.33,283.31,INR
+2026-11-12,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.39,1040.65,INR
+2026-11-12,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,48773.59,280.91,INR
+2026-11-12,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,96.51,213.93,INR
+2026-11-12,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,208.13,344.18,INR
+2026-11-13,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.05,1798.65,INR
+2026-11-13,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.33,1609.96,INR
+2026-11-13,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,89.21,418.69,INR
+2026-11-13,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,78.82,302.2,INR
+2026-11-13,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.99,996.0,INR
+2026-11-13,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,44548.02,238.81,INR
+2026-11-13,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,113.91,262.7,INR
+2026-11-13,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,199.7,380.62,INR
+2026-11-14,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.39,1794.2,INR
+2026-11-14,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.93,1542.75,INR
+2026-11-14,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,85.93,367.42,INR
+2026-11-14,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,75.01,345.06,INR
+2026-11-14,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.27,1072.32,INR
+2026-11-14,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49359.82,252.13,INR
+2026-11-14,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,107.98,257.46,INR
+2026-11-14,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,176.79,385.67,INR
+2026-11-15,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.98,1503.25,INR
+2026-11-15,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.2,1535.78,INR
+2026-11-15,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,86.25,460.65,INR
+2026-11-15,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,81.11,341.02,INR
+2026-11-15,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.14,1318.97,INR
+2026-11-15,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53770.18,307.73,INR
+2026-11-15,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,114.98,225.44,INR
+2026-11-15,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,190.91,374.27,INR
+2026-11-16,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.56,1861.53,INR
+2026-11-16,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.65,1607.46,INR
+2026-11-16,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,109.32,386.86,INR
+2026-11-16,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,76.42,328.44,INR
+2026-11-16,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.96,1222.71,INR
+2026-11-16,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,44588.52,251.94,INR
+2026-11-16,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,91.21,218.88,INR
+2026-11-16,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,191.05,329.77,INR
+2026-11-17,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.28,1588.35,INR
+2026-11-17,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.22,1325.93,INR
+2026-11-17,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,93.02,393.46,INR
+2026-11-17,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,91.65,354.37,INR
+2026-11-17,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.09,1211.86,INR
+2026-11-17,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,54285.37,318.87,INR
+2026-11-17,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,114.77,270.15,INR
+2026-11-17,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,177.61,421.84,INR
+2026-11-18,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.2,1886.7,INR
+2026-11-18,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.97,1488.79,INR
+2026-11-18,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,105.29,452.95,INR
+2026-11-18,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,81.86,318.99,INR
+2026-11-18,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,23.38,1070.21,INR
+2026-11-18,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,52004.42,275.97,INR
+2026-11-18,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,87.79,267.37,INR
+2026-11-18,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,186.69,381.78,INR
+2026-11-19,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.06,1922.53,INR
+2026-11-19,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.96,1589.11,INR
+2026-11-19,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,108.22,357.31,INR
+2026-11-19,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,85.54,342.34,INR
+2026-11-19,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.18,1135.66,INR
+2026-11-19,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,43449.96,268.09,INR
+2026-11-19,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,91.53,242.48,INR
+2026-11-19,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,182.71,371.98,INR
+2026-11-20,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.36,1581.95,INR
+2026-11-20,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.47,1331.86,INR
+2026-11-20,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,99.56,428.33,INR
+2026-11-20,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.38,305.0,INR
+2026-11-20,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.12,994.2,INR
+2026-11-20,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49393.73,303.85,INR
+2026-11-20,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,110.73,212.95,INR
+2026-11-20,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,170.04,373.31,INR
+2026-11-21,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.86,1933.6,INR
+2026-11-21,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.79,1479.21,INR
+2026-11-21,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,89.77,438.9,INR
+2026-11-21,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,74.58,361.54,INR
+2026-11-21,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.2,1203.33,INR
+2026-11-21,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,56057.0,269.23,INR
+2026-11-21,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,96.89,215.92,INR
+2026-11-21,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,211.97,357.83,INR
+2026-11-22,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.12,1564.41,INR
+2026-11-22,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.01,1485.55,INR
+2026-11-22,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,88.98,417.08,INR
+2026-11-22,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.32,293.71,INR
+2026-11-22,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.41,980.7,INR
+2026-11-22,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,57322.32,306.64,INR
+2026-11-22,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,88.97,234.41,INR
+2026-11-22,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,192.98,331.07,INR
+2026-11-23,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.14,1817.69,INR
+2026-11-23,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.29,1321.61,INR
+2026-11-23,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,108.2,374.28,INR
+2026-11-23,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,71.2,344.3,INR
+2026-11-23,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.43,1320.06,INR
+2026-11-23,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,42627.12,282.56,INR
+2026-11-23,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,98.2,250.8,INR
+2026-11-23,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,207.68,405.36,INR
+2026-11-24,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.36,1522.2,INR
+2026-11-24,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.16,1478.36,INR
+2026-11-24,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,88.01,367.92,INR
+2026-11-24,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,82.15,344.23,INR
+2026-11-24,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,27.34,1109.99,INR
+2026-11-24,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,44597.45,264.42,INR
+2026-11-24,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,87.53,223.94,INR
+2026-11-24,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,206.0,386.09,INR
+2026-11-25,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.01,1754.87,INR
+2026-11-25,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.09,1480.0,INR
+2026-11-25,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,94.05,439.96,INR
+2026-11-25,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,80.23,321.7,INR
+2026-11-25,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.53,1235.51,INR
+2026-11-25,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,55968.69,242.58,INR
+2026-11-25,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,99.85,272.74,INR
+2026-11-25,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,199.97,335.85,INR
+2026-11-26,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.2,1747.9,INR
+2026-11-26,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.92,1600.63,INR
+2026-11-26,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,88.96,474.67,INR
+2026-11-26,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,81.64,354.64,INR
+2026-11-26,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,25.32,1103.57,INR
+2026-11-26,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,56816.79,302.07,INR
+2026-11-26,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,85.5,259.47,INR
+2026-11-26,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,185.73,330.7,INR
+2026-11-27,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.84,1465.31,INR
+2026-11-27,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.04,1521.5,INR
+2026-11-27,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,100.03,436.2,INR
+2026-11-27,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,84.84,311.88,INR
+2026-11-27,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.26,1005.94,INR
+2026-11-27,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46662.02,289.75,INR
+2026-11-27,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,100.34,226.31,INR
+2026-11-27,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,218.48,346.16,INR
+2026-11-28,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.21,1718.56,INR
+2026-11-28,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.01,1456.4,INR
+2026-11-28,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,86.98,442.81,INR
+2026-11-28,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,85.52,339.07,INR
+2026-11-28,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.82,1269.53,INR
+2026-11-28,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49017.25,245.24,INR
+2026-11-28,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,103.26,236.64,INR
+2026-11-28,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,214.5,358.26,INR
+2026-11-29,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.26,1822.74,INR
+2026-11-29,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.21,1487.32,INR
+2026-11-29,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,113.59,377.64,INR
+2026-11-29,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,86.79,322.21,INR
+2026-11-29,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.6,1226.16,INR
+2026-11-29,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,54216.86,248.66,INR
+2026-11-29,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,111.59,223.35,INR
+2026-11-29,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,171.76,410.94,INR
+2026-11-30,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.36,1856.63,INR
+2026-11-30,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.27,1216.83,INR
+2026-11-30,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,87.31,429.66,INR
+2026-11-30,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,76.64,315.7,INR
+2026-11-30,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.48,1149.87,INR
+2026-11-30,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46326.74,268.89,INR
+2026-11-30,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,102.22,211.41,INR
+2026-11-30,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,183.7,405.4,INR
+2026-12-01,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.72,1704.5,INR
+2026-12-01,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.47,1552.43,INR
+2026-12-01,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,96.49,416.44,INR
+2026-12-01,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,90.35,286.41,INR
+2026-12-01,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,24.38,1273.33,INR
+2026-12-01,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,53609.99,314.77,INR
+2026-12-01,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,94.65,234.19,INR
+2026-12-01,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,213.22,370.45,INR
+2026-12-02,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.96,1583.34,INR
+2026-12-02,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.01,1346.58,INR
+2026-12-02,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,90.38,470.64,INR
+2026-12-02,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,91.55,349.22,INR
+2026-12-02,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.9,1306.66,INR
+2026-12-02,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46734.6,277.07,INR
+2026-12-02,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,94.82,264.83,INR
+2026-12-02,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,170.48,386.05,INR
+2026-12-03,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.46,1547.34,INR
+2026-12-03,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,20.74,1317.64,INR
+2026-12-03,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,102.75,415.45,INR
+2026-12-03,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,86.54,319.36,INR
+2026-12-03,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.88,1044.92,INR
+2026-12-03,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46176.9,301.88,INR
+2026-12-03,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,97.3,204.46,INR
+2026-12-03,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,190.79,349.56,INR
+2026-12-04,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,26.72,1873.18,INR
+2026-12-04,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.01,1589.42,INR
+2026-12-04,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,110.47,439.82,INR
+2026-12-04,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,70.49,341.81,INR
+2026-12-04,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.11,1160.29,INR
+2026-12-04,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,43398.43,279.33,INR
+2026-12-04,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,106.35,275.78,INR
+2026-12-04,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,225.28,333.61,INR
+2026-12-05,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.14,1902.62,INR
+2026-12-05,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.23,1484.36,INR
+2026-12-05,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,87.55,479.79,INR
+2026-12-05,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,71.2,281.18,INR
+2026-12-05,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.94,1260.39,INR
+2026-12-05,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49024.74,285.7,INR
+2026-12-05,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,92.1,273.42,INR
+2026-12-05,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,188.9,352.75,INR
+2026-12-06,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,25.45,1853.42,INR
+2026-12-06,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,18.91,1498.85,INR
+2026-12-06,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,87.24,391.27,INR
+2026-12-06,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,86.72,291.46,INR
+2026-12-06,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,21.52,1179.22,INR
+2026-12-06,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,49490.83,251.81,INR
+2026-12-06,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,101.08,233.27,INR
+2026-12-06,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,182.46,432.97,INR
+2026-12-07,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,22.31,1602.24,INR
+2026-12-07,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,17.95,1240.36,INR
+2026-12-07,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,109.79,443.44,INR
+2026-12-07,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,68.97,338.9,INR
+2026-12-07,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,22.76,1265.89,INR
+2026-12-07,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46223.28,245.66,INR
+2026-12-07,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,100.4,229.61,INR
+2026-12-07,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,185.61,400.2,INR
+2026-12-08,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,20.62,1950.25,INR
+2026-12-08,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,19.71,1359.84,INR
+2026-12-08,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,92.5,451.26,INR
+2026-12-08,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,87.29,316.36,INR
+2026-12-08,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.49,1025.73,INR
+2026-12-08,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,57238.51,307.75,INR
+2026-12-08,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,109.71,213.41,INR
+2026-12-08,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,207.82,365.44,INR
+2026-12-09,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,24.59,1773.79,INR
+2026-12-09,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.88,1298.7,INR
+2026-12-09,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,86.93,359.75,INR
+2026-12-09,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,78.64,358.64,INR
+2026-12-09,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.92,1021.93,INR
+2026-12-09,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,47473.25,307.67,INR
+2026-12-09,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,98.83,207.07,INR
+2026-12-09,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,204.43,342.15,INR
+2026-12-10,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,23.24,1864.06,INR
+2026-12-10,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,21.1,1202.38,INR
+2026-12-10,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,91.44,378.77,INR
+2026-12-10,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,74.72,289.97,INR
+2026-12-10,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,20.65,1282.28,INR
+2026-12-10,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,46186.77,290.01,INR
+2026-12-10,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,97.36,225.25,INR
+2026-12-10,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,173.66,385.78,INR
+2026-12-11,AZ-SUB-001,Virtual Machines,vm-azure-001,centralindia,21.39,1587.69,INR
+2026-12-11,AZ-SUB-001,Virtual Machines,vm-azure-002,centralindia,22.31,1273.77,INR
+2026-12-11,AZ-SUB-002,Blob Storage,blob-azure-001,centralindia,103.92,423.25,INR
+2026-12-11,AZ-SUB-002,Blob Storage,blob-azure-002,centralindia,87.08,349.01,INR
+2026-12-11,AZ-SUB-001,Azure SQL Database,sql-azure-001,centralindia,26.03,1318.84,INR
+2026-12-11,AZ-SUB-003,Azure Functions,func-azure-001,centralindia,50667.77,268.17,INR
+2026-12-11,AZ-SUB-003,Azure Monitor,monitor-azure-001,centralindia,112.38,238.9,INR
+2026-12-11,AZ-SUB-001,Managed Disks,disk-azure-001,centralindia,193.3,380.27,INR
