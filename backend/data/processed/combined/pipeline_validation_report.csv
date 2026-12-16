@@ -1,0 +1,37 @@
+Test,Status,Details
+AWS raw CSV file,PASS,File exists
+AWS raw record count,PASS,Found 720 records; expected 720
+Azure raw CSV file,PASS,File exists
+Azure raw record count,PASS,Found 720 records; expected 720
+GCP raw CSV file,PASS,File exists
+GCP raw record count,PASS,Found 720 records; expected 720
+AWS Parquet file,PASS,File exists
+AWS Parquet record count,PASS,Found 720 records
+Azure Parquet file,PASS,File exists
+Azure Parquet record count,PASS,Found 720 records
+GCP Parquet file,PASS,File exists
+GCP Parquet record count,PASS,Found 720 records
+Cleaned Parquet file,PASS,File exists
+Cleaned dataset record count,PASS,Found 2160 records
+Cleaned provider names,PASS,"Found providers: ['AWS', 'Azure', 'GCP']"
+FOCUS standardized file,PASS,File exists
+Standardized record count,PASS,Found 2160 records
+Standardized column names,PASS,Found 12 columns
+Required columns,PASS,Missing columns: []
+Required field missing values,PASS,Missing values found: 0
+Negative billing costs,PASS,Negative cost records: 0
+AWS standardized records,PASS,Found 720 records
+Azure standardized records,PASS,Found 720 records
+GCP standardized records,PASS,Found 720 records
+AWS cost reconciliation,PASS,"Raw: 566577.41, Standardized: 566577.41"
+Azure cost reconciliation,PASS,"Raw: 531623.33, Standardized: 531623.33"
+GCP cost reconciliation,PASS,"Raw: 506602.59, Standardized: 506602.59"
+DuckDB Parquet query,PASS,DuckDB returned 2160 records
+Analysis report: provider_cost_summary.csv,PASS,File exists
+Analysis report: service_cost_summary.csv,PASS,File exists
+Analysis report: region_cost_summary.csv,PASS,File exists
+Analysis report: daily_cost_summary.csv,PASS,File exists
+Analysis report: monthly_cost_summary.csv,PASS,File exists
+Analysis report: top_10_resources.csv,PASS,File exists
+Analysis report: provider_usage_summary.csv,PASS,File exists
+Analysis report: cost_contribution.csv,PASS,File exists
