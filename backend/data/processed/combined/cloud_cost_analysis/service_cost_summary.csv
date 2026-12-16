@@ -1,0 +1,19 @@
+ProviderName,ServiceName,total_cost
+AWS,Amazon EC2,299711.38
+Azure,Virtual Machines,281568.09
+GCP,Compute Engine,268578.24
+AWS,Amazon RDS,108576.86
+Azure,Azure SQL Database,103120.33
+GCP,Cloud SQL,99088.06
+AWS,Amazon S3,72792.87
+Azure,Blob Storage,66758.99
+GCP,Cloud Storage,63239.83
+AWS,Amazon EBS,36107.08
+Azure,Managed Disks,33861.62
+GCP,Persistent Disk,32094.12
+AWS,AWS Lambda,26963.41
+Azure,Azure Functions,24983.12
+GCP,Cloud Functions,23612.54
+AWS,Amazon CloudWatch,22425.81
+Azure,Azure Monitor,21331.18
+GCP,Cloud Monitoring,19989.8

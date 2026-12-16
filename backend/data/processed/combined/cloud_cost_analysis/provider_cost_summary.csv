@@ -1,0 +1,4 @@
+ProviderName,total_records,total_cost,average_cost
+AWS,720,566577.41,786.91
+Azure,720,531623.33,738.37
+GCP,720,506602.59,703.61

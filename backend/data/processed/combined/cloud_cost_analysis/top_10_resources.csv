@@ -1,0 +1,11 @@
+ProviderName,ResourceId,ServiceName,RegionId,total_cost
+AWS,i-aws-ec2-001,Amazon EC2,ap-south-1,162670.49
+Azure,vm-azure-001,Virtual Machines,centralindia,154188.99
+GCP,compute-gcp-001,Compute Engine,asia-south1,148149.55
+AWS,i-aws-ec2-002,Amazon EC2,ap-south-1,137040.89
+Azure,vm-azure-002,Virtual Machines,centralindia,127379.1
+GCP,compute-gcp-002,Compute Engine,asia-south1,120428.69
+AWS,rds-aws-001,Amazon RDS,ap-south-1,108576.86
+Azure,sql-azure-001,Azure SQL Database,centralindia,103120.33
+GCP,sql-gcp-001,Cloud SQL,asia-south1,99088.06
+AWS,s3-aws-001,Amazon S3,ap-south-1,41069.31
