@@ -1,0 +1,13 @@
+Department,ProviderName,BillingCurrency,TotalCost
+Data Analytics,AWS,INR,194394.05
+Data Analytics,GCP,INR,147476.42
+Data Analytics,Azure,INR,131914.75
+Engineering,GCP,INR,184341.65
+Engineering,AWS,INR,77176.39
+Engineering,Azure,INR,71826.19
+Marketing,Azure,INR,148710.28
+Marketing,AWS,INR,135540.27
+Marketing,GCP,INR,119077.86
+Product,Azure,INR,179172.11
+Product,AWS,INR,159466.7
+Product,GCP,INR,55706.66

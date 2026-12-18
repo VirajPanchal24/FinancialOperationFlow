@@ -1,0 +1,25 @@
+ProviderName,BillingAccountId,ResourceId,ServiceName,Department,ProjectName,Environment
+AWS,AWS-ACC-001,ebs-aws-001,Amazon EBS,Engineering,Cloud Platform,Production
+AWS,AWS-ACC-001,i-aws-ec2-001,Amazon EC2,Data Analytics,Data Warehouse,Staging
+AWS,AWS-ACC-001,i-aws-ec2-002,Amazon EC2,Product,Customer Analytics,Development
+AWS,AWS-ACC-001,rds-aws-001,Amazon RDS,Marketing,Digital Commerce,Production
+AWS,AWS-ACC-002,s3-aws-001,Amazon S3,Engineering,Cloud Platform,Staging
+AWS,AWS-ACC-002,s3-aws-002,Amazon S3,Data Analytics,Data Warehouse,Development
+AWS,AWS-ACC-003,cw-aws-001,Amazon CloudWatch,Product,Customer Analytics,Production
+AWS,AWS-ACC-003,lambda-aws-001,AWS Lambda,Marketing,Digital Commerce,Staging
+Azure,AZ-SUB-001,disk-azure-001,Managed Disks,Engineering,Cloud Platform,Development
+Azure,AZ-SUB-001,sql-azure-001,Azure SQL Database,Data Analytics,Data Warehouse,Production
+Azure,AZ-SUB-001,vm-azure-001,Virtual Machines,Product,Customer Analytics,Staging
+Azure,AZ-SUB-001,vm-azure-002,Virtual Machines,Marketing,Digital Commerce,Development
+Azure,AZ-SUB-002,blob-azure-001,Blob Storage,Engineering,Cloud Platform,Production
+Azure,AZ-SUB-002,blob-azure-002,Blob Storage,Data Analytics,Data Warehouse,Staging
+Azure,AZ-SUB-003,func-azure-001,Azure Functions,Product,Customer Analytics,Development
+Azure,AZ-SUB-003,monitor-azure-001,Azure Monitor,Marketing,Digital Commerce,Production
+GCP,GCP-PROJ-001,compute-gcp-001,Compute Engine,Engineering,Cloud Platform,Staging
+GCP,GCP-PROJ-001,compute-gcp-002,Compute Engine,Data Analytics,Data Warehouse,Development
+GCP,GCP-PROJ-001,disk-gcp-001,Persistent Disk,Product,Customer Analytics,Production
+GCP,GCP-PROJ-001,sql-gcp-001,Cloud SQL,Marketing,Digital Commerce,Staging
+GCP,GCP-PROJ-002,storage-gcp-001,Cloud Storage,Engineering,Cloud Platform,Development
+GCP,GCP-PROJ-002,storage-gcp-002,Cloud Storage,Data Analytics,Data Warehouse,Production
+GCP,GCP-PROJ-003,functions-gcp-001,Cloud Functions,Product,Customer Analytics,Staging
+GCP,GCP-PROJ-003,monitor-gcp-001,Cloud Monitoring,Marketing,Digital Commerce,Development
