@@ -1,0 +1,4 @@
+ProviderName,BillingCurrency,TotalCloudCost,TotalActiveCustomerDays,TotalTransactions,TotalAPIRequests,TotalBillingRecords,CostPerCustomer,CostPerTransaction,CostPer1000Requests
+AWS,INR,566577.41,107645,1260524,43374326,720,5.2634,0.4495,13.0625
+Azure,INR,531623.33,80375,981794,35504831,720,6.6143,0.5415,14.9733
+GCP,INR,506602.59,62600,753643,26969838,720,8.0927,0.6722,18.784
