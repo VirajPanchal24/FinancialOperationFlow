@@ -1,0 +1,4 @@
+ProviderName,BillingCurrency,TotalDays,AverageDailyCost,HighestDailyCost,TotalAnomalies
+AWS,INR,90,6295.3,9416.55,6
+Azure,INR,90,5906.93,6412.03,7
+GCP,INR,90,5628.92,6176.33,5

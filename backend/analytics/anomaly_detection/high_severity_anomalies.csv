@@ -1,0 +1,2 @@
+UsageDate,ProviderName,BillingCurrency,DailyCost,BillingRecords,AverageCost,StandardDeviation,PopulationStdDev,ZScore,Previous7DayAverage,Previous7DayStdDev,RollingZScore,AnomalyDetected,AnomalyType,Severity
+2026-12-04,AWS,INR,9416.550000000001,8,6295.3045555555545,422.8966134556673,420.5406251327269,7.421983175726125,6280.0,211.57505078407985,14.824763072849105,True,High Cost Anomaly,High
