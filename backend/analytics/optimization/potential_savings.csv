@@ -1,0 +1,19 @@
+ProviderName,ServiceName,BillingCurrency,TotalCost,BillingRecords,CostContributionPercent,CostRank,OptimizationPriority,ServiceCategory,AssumedSavingsRate,EstimatedPotentialSavings,SavingsAssumption,EstimateType
+AWS,Amazon EC2,INR,299711.38,180,52.898575677417135,1,High,Compute,0.15,44956.71,15.0%,Illustrative scenario - not verified savings
+AWS,Amazon RDS,INR,108576.86,90,19.163640851829935,2,High,Database,0.1,10857.69,10.0%,Illustrative scenario - not verified savings
+AWS,Amazon S3,INR,72792.87,180,12.84782427170896,3,Low,Storage,0.1,7279.29,10.0%,Illustrative scenario - not verified savings
+AWS,Amazon EBS,INR,36107.08,90,6.372841444560947,4,Low,Other,0.05,1805.35,5.0%,Illustrative scenario - not verified savings
+AWS,AWS Lambda,INR,26963.41,90,4.758998421769057,5,Low,Other,0.05,1348.17,5.0%,Illustrative scenario - not verified savings
+AWS,Amazon CloudWatch,INR,22425.81,90,3.958119332713953,6,Low,Other,0.05,1121.29,5.0%,Illustrative scenario - not verified savings
+Azure,Virtual Machines,INR,281568.09,180,52.96383249395771,1,High,Compute,0.15,42235.21,15.0%,Illustrative scenario - not verified savings
+Azure,Azure SQL Database,INR,103120.33,90,19.397254443291644,2,High,Database,0.1,10312.03,10.0%,Illustrative scenario - not verified savings
+Azure,Blob Storage,INR,66758.99,180,12.557573423273203,3,Low,Storage,0.1,6675.9,10.0%,Illustrative scenario - not verified savings
+Azure,Managed Disks,INR,33861.62,90,6.369475921984086,4,Low,Storage,0.1,3386.16,10.0%,Illustrative scenario - not verified savings
+Azure,Azure Functions,INR,24983.12,90,4.69940248860034,5,Low,Other,0.05,1249.16,5.0%,Illustrative scenario - not verified savings
+Azure,Azure Monitor,INR,21331.18,90,4.01246122889302,6,Low,Other,0.05,1066.56,5.0%,Illustrative scenario - not verified savings
+GCP,Compute Engine,INR,268578.24,180,53.01556788329882,1,High,Compute,0.15,40286.74,15.0%,Illustrative scenario - not verified savings
+GCP,Cloud SQL,INR,99088.06,90,19.55932755890569,2,High,Database,0.1,9908.81,10.0%,Illustrative scenario - not verified savings
+GCP,Cloud Storage,INR,63239.83,180,12.483124099306323,3,Low,Storage,0.1,6323.98,10.0%,Illustrative scenario - not verified savings
+GCP,Persistent Disk,INR,32094.12,90,6.335166979702967,4,Low,Storage,0.1,3209.41,10.0%,Illustrative scenario - not verified savings
+GCP,Cloud Functions,INR,23612.54,90,4.660959194859229,5,Low,Other,0.05,1180.63,5.0%,Illustrative scenario - not verified savings
+GCP,Cloud Monitoring,INR,19989.8,90,3.9458542839269737,6,Low,Other,0.05,999.49,5.0%,Illustrative scenario - not verified savings

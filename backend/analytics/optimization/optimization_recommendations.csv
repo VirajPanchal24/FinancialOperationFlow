@@ -1,0 +1,43 @@
+ProviderName,ItemType,ItemName,BillingCurrency,CurrentCost,Priority,Recommendation
+AWS,Service,Amazon EC2,INR,299711.38,High,"Review compute utilization, instance sizing and scheduling. Check whether workloads can use smaller or scheduled resources."
+Azure,Service,Virtual Machines,INR,281568.09,High,"Review compute utilization, instance sizing and scheduling. Check whether workloads can use smaller or scheduled resources."
+GCP,Service,Compute Engine,INR,268578.24,High,"Review compute utilization, instance sizing and scheduling. Check whether workloads can use smaller or scheduled resources."
+AWS,Resource,i-aws-ec2-001,INR,162670.49,High,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+Azure,Resource,vm-azure-001,INR,154188.99,High,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+GCP,Resource,compute-gcp-001,INR,148149.55,High,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+AWS,Service,Amazon RDS,INR,108576.86,High,"Review database sizing, workload patterns and storage configuration."
+Azure,Service,Azure SQL Database,INR,103120.33,High,"Review database sizing, workload patterns and storage configuration."
+GCP,Service,Cloud SQL,INR,99088.06,High,"Review database sizing, workload patterns and storage configuration."
+AWS,Service,Amazon S3,INR,72792.87,Low,"Review storage growth, retention policies, backup duplication and storage tiers."
+Azure,Service,Blob Storage,INR,66758.99,Low,"Review storage growth, retention policies, backup duplication and storage tiers."
+GCP,Service,Cloud Storage,INR,63239.83,Low,"Review storage growth, retention policies, backup duplication and storage tiers."
+AWS,Service,Amazon EBS,INR,36107.08,Low,Investigate the service's cost drivers and compare usage with business demand.
+Azure,Service,Managed Disks,INR,33861.62,Low,"Review storage growth, retention policies, backup duplication and storage tiers."
+GCP,Service,Persistent Disk,INR,32094.12,Low,"Review storage growth, retention policies, backup duplication and storage tiers."
+AWS,Service,AWS Lambda,INR,26963.41,Low,Investigate the service's cost drivers and compare usage with business demand.
+Azure,Service,Azure Functions,INR,24983.12,Low,Investigate the service's cost drivers and compare usage with business demand.
+GCP,Service,Cloud Functions,INR,23612.54,Low,Investigate the service's cost drivers and compare usage with business demand.
+AWS,Service,Amazon CloudWatch,INR,22425.81,Low,Investigate the service's cost drivers and compare usage with business demand.
+Azure,Service,Azure Monitor,INR,21331.18,Low,Investigate the service's cost drivers and compare usage with business demand.
+GCP,Service,Cloud Monitoring,INR,19989.8,Low,Investigate the service's cost drivers and compare usage with business demand.
+AWS,Resource,i-aws-ec2-002,INR,137040.89,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+Azure,Resource,vm-azure-002,INR,127379.1,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+GCP,Resource,compute-gcp-002,INR,120428.69,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+AWS,Resource,rds-aws-001,INR,108576.86,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+Azure,Resource,sql-azure-001,INR,103120.33,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+GCP,Resource,sql-gcp-001,INR,99088.06,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+AWS,Resource,s3-aws-001,INR,41069.31,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+Azure,Resource,blob-azure-001,INR,37964.57,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+GCP,Resource,storage-gcp-001,INR,36192.1,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+AWS,Resource,ebs-aws-001,INR,36107.08,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+Azure,Resource,disk-azure-001,INR,33861.62,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+GCP,Resource,disk-gcp-001,INR,32094.12,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+AWS,Resource,s3-aws-002,INR,31723.56,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+Azure,Resource,blob-azure-002,INR,28794.42,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+GCP,Resource,storage-gcp-002,INR,27047.73,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+AWS,Resource,lambda-aws-001,INR,26963.41,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+Azure,Resource,func-azure-001,INR,24983.12,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+GCP,Resource,functions-gcp-001,INR,23612.54,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+AWS,Resource,cw-aws-001,INR,22425.81,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+Azure,Resource,monitor-azure-001,INR,21331.18,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."
+GCP,Resource,monitor-gcp-001,INR,19989.8,Review,"Investigate this high-cost resource. Review its usage, configuration, ownership and business requirement before making changes."

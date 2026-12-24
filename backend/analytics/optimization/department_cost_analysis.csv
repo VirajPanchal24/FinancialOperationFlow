@@ -1,0 +1,13 @@
+ProviderName,Department,TotalCost
+AWS,Data Analytics,194394.05
+GCP,Engineering,184341.65
+Azure,Product,179172.11000000002
+AWS,Product,159466.7
+Azure,Marketing,148710.28
+GCP,Data Analytics,147476.42
+AWS,Marketing,135540.27
+Azure,Data Analytics,131914.75
+GCP,Marketing,119077.86
+AWS,Engineering,77176.39
+Azure,Engineering,71826.19
+GCP,Product,55706.66

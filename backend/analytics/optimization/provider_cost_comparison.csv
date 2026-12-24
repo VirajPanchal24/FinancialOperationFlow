@@ -1,0 +1,4 @@
+ProviderName,BillingCurrency,TotalCost,BillingRecords
+AWS,INR,566577.41,720
+Azure,INR,531623.33,720
+GCP,INR,506602.59,720

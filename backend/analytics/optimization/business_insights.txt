@@ -1,0 +1,32 @@
+FINOPSFLOW - CLOUD COST OPTIMIZATION INSIGHTS
+============================================================
+Total cloud spending: 1,604,803.33
+
+PROVIDER COST INSIGHTS
+----------------------------------------
+AWS (INR): 566,577.41
+Azure (INR): 531,623.33
+GCP (INR): 506,602.59
+
+TOP EXPENSIVE SERVICES
+----------------------------------------
+AWS - Amazon EC2: 299,711.38 INR
+AWS - Amazon RDS: 108,576.86 INR
+AWS - Amazon S3: 72,792.87 INR
+AWS - Amazon EBS: 36,107.08 INR
+AWS - AWS Lambda: 26,963.41 INR
+
+HIGH-COST RESOURCES
+----------------------------------------
+AWS - i-aws-ec2-001: 162,670.49 INR
+Azure - vm-azure-001: 154,188.99 INR
+GCP - compute-gcp-001: 148,149.55 INR
+AWS - i-aws-ec2-002: 137,040.89 INR
+Azure - vm-azure-002: 127,379.10 INR
+
+ILLUSTRATIVE SAVINGS SCENARIO
+----------------------------------------
+Estimated potential savings: 194,202.58
+Note: Savings are based on assumed percentages. They are not verified or guaranteed.
+
+Recommendations require business and technical validation before implementation.

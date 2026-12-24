@@ -1,0 +1,13 @@
+ProviderName,ProjectName,TotalCost
+AWS,Data Warehouse,194394.05
+GCP,Cloud Platform,184341.65
+Azure,Customer Analytics,179172.11000000002
+AWS,Customer Analytics,159466.7
+Azure,Digital Commerce,148710.28
+GCP,Data Warehouse,147476.42
+AWS,Digital Commerce,135540.27
+Azure,Data Warehouse,131914.75
+GCP,Digital Commerce,119077.86
+AWS,Cloud Platform,77176.39
+Azure,Cloud Platform,71826.19
+GCP,Customer Analytics,55706.66
