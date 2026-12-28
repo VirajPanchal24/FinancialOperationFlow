@@ -1,0 +1,10 @@
+Module,RecordCount,CostColumnFound,CostTotal
+daily_trends,90,Not identified,
+provider_daily_cost,270,DailyCost,1604803.33
+allocation,2160,BilledCost,1604803.33
+provider_allocation,3,TotalCost,1604803.33
+unit_economics,270,Not identified,
+anomaly,270,DailyCost,1604803.33
+detected_anomalies,18,DailyCost,112682.96
+forecast,90,ForecastCost,540983.69
+optimization,42,Not identified,

@@ -1,0 +1,10 @@
+Module,FileName,Status,Rows,Columns,MissingValues
+daily_trends,daily_cost_trends.csv,AVAILABLE,90,6,9
+provider_daily_cost,provider_daily_cost.csv,AVAILABLE,270,3,0
+allocation,allocated_cloud_billing.parquet,AVAILABLE,2160,15,0
+provider_allocation,provider_allocation.csv,AVAILABLE,3,4,0
+unit_economics,daily_unit_economics.csv,AVAILABLE,270,12,0
+anomaly,daily_anomaly_analysis.csv,AVAILABLE,270,15,63
+detected_anomalies,detected_anomalies.csv,AVAILABLE,18,15,0
+forecast,30_day_cost_forecast.csv,AVAILABLE,90,6,0
+optimization,optimization_recommendations.csv,AVAILABLE,42,7,0
