@@ -1,53 +1,56 @@
-
 # FinOpsFlow
 ## Cloud Cost Intelligence & Unit Economics Engine
 
-### Project Overview
+## Project Overview
 
-FinOpsFlow is a cloud cost analytics project designed to analyze
-billing data from AWS, Microsoft Azure and Google Cloud Platform.
+FinOpsFlow is a cloud cost analytics project designed to analyze billing data from AWS, Microsoft Azure and Google Cloud Platform (GCP).
 
-The project helps identify cloud spending patterns, compare
-cloud providers and understand resource-level costs.
+The project helps identify cloud spending patterns, compare cloud providers, understand resource-level costs, measure unit economics, detect unusual spending, forecast future cloud costs and identify cost optimization opportunities.
 
-### Week 1 - Data Engineering Foundation
+The project uses Python, SQL, Pandas, DuckDB, statistical analysis and Microsoft Power BI to transform raw cloud billing data into meaningful business insights.
 
-#### Day 1: Project Setup
+---
+
+# Week 1 – Data Engineering Foundation
+
+## Day 1: Project Setup
 - Created project structure.
 - Configured Python environment.
 - Installed required packages.
 
-#### Day 2: Mock Billing Data Generation
+## Day 2: Mock Billing Data Generation
 - Generated AWS billing data.
 - Generated Azure billing data.
 - Generated GCP billing data.
 - Created 2,160 mock billing records.
 
-#### Day 3: Data Ingestion
+## Day 3: Data Ingestion
 - Inspected CSV datasets using Pandas.
 - Converted CSV files into Parquet.
 - Combined cloud billing datasets.
 
-#### Day 4: Data Cleaning
+## Day 4: Data Cleaning
 - Checked missing values.
 - Removed duplicate records.
 - Validated dates and numeric fields.
 - Saved cleaned Parquet data.
 
-#### Day 5: FOCUS-Inspired Standardization
+## Day 5: FOCUS-Inspired Standardization
 - Standardized AWS billing data.
 - Standardized Azure billing data.
 - Standardized GCP billing data.
 - Created a common 12-column structure.
 
-#### Day 6: Cloud Cost Analytics
+## Day 6: Cloud Cost Analytics
 - Provider-wise cost analysis.
 - Service-wise cost analysis.
 - Region-wise cost analysis.
 - Daily and monthly cost analysis.
 - Top 10 expensive resources.
+- Provider usage analysis.
+- Cost contribution analysis.
 
-#### Day 7: Pipeline Validation
+## Day 7: Pipeline Validation
 - Validated generated datasets.
 - Checked record counts.
 - Reconciled cloud costs.
@@ -55,7 +58,6 @@ cloud providers and understand resource-level costs.
 - Generated pipeline validation report.
 
 ### Technologies Used
-
 - Python
 - Pandas
 - DuckDB
@@ -66,22 +68,22 @@ cloud providers and understand resource-level costs.
 
 ### Project Data
 
-Cloud providers:
+Cloud Providers:
 - AWS
 - Microsoft Azure
 - Google Cloud Platform
 
-Expected mock records: 2,160
+Expected Mock Records: 2,160
 
 ### Main Output Files
-
 - cleaned_cloud_billing.parquet
 - focus_standardized.parquet
+- focus_standardized.csv
 - pipeline_validation_report.csv
 
 ### How to Run
 
-From the project root:
+Run the following commands from the project root:
 
 ```bash
 python backend/scripts/generate_mock_data.py
@@ -93,25 +95,17 @@ python backend/scripts/cloud_cost_analysis.py
 python backend/scripts/validate_pipeline.py
 ```
 
-### Current Project Status
+---
 
-Week 1: Data Engineering Foundation
+# Week 2 – Advanced Cloud Cost Analytics
 
+## Project Overview
 
-# FinOpsFlow
-
-## Cloud Cost Intelligence & Unit Economics Engine
-
-### Week 2 – Advanced Cloud Cost Analytics
-
-### Project Overview
-
-During Week 2, the focus is on developing advanced cloud cost analytics features to understand spending patterns, allocate cloud expenses, measure unit economics, detect unusual costs, forecast future spending and identify cost optimization opportunities.
+During Week 2, the focus was on developing advanced cloud cost analytics features to understand spending patterns, allocate cloud expenses, measure unit economics, detect unusual costs, forecast future spending and identify cost optimization opportunities.
 
 The analytics modules use standardized billing data from AWS, Microsoft Azure and Google Cloud Platform.
 
-### Day 8: Daily Cloud Cost Trends
-
+## Day 8: Daily Cloud Cost Trends
 - Calculated daily cloud spending.
 - Compared AWS, Azure and GCP spending trends.
 - Calculated day-over-day cost changes.
@@ -120,14 +114,11 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 - Identified highest and lowest spending days.
 - Generated daily cost trend reports and visualizations.
 
-**Main File:**
-- `daily_cost_trends.py`
+**Main File:** `daily_cost_trends.py`
 
-**Output Folder:**
-- `backend/analytics/daily_trends/`
+**Output Folder:** `backend/analytics/daily_trends/`
 
-### Day 9: Cloud Cost Allocation
-
+## Day 9: Cloud Cost Allocation
 - Implemented provider-wise cost allocation.
 - Implemented account-wise cost allocation.
 - Implemented service-wise cost allocation.
@@ -137,17 +128,13 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 - Calculated cost contribution percentages.
 - Created resource allocation mapping data.
 
-**Main File:**
-- `cost_allocation.py`
+**Main File:** `cost_allocation.py`
 
-**Additional Dataset:**
-- `resource_allocation_mapping.csv`
+**Additional Dataset:** `resource_allocation_mapping.csv`
 
-**Output Folder:**
-- `backend/analytics/cost_allocation/`
+**Output Folder:** `backend/analytics/cost_allocation/`
 
-### Day 10: Unit Economics
-
+## Day 10: Unit Economics
 - Generated synthetic business activity data.
 - Calculated cost per active customer-day.
 - Calculated cost per transaction.
@@ -161,14 +148,11 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 - `generate_business_activity.py`
 - `unit_economics.py`
 
-**Additional Dataset:**
-- `business_activity.csv`
+**Additional Dataset:** `business_activity.csv`
 
-**Output Folder:**
-- `backend/analytics/unit_economics/`
+**Output Folder:** `backend/analytics/unit_economics/`
 
-### Day 11: Cloud Cost Anomaly Detection
-
+## Day 11: Cloud Cost Anomaly Detection
 - Analysed daily cloud spending.
 - Calculated average and standard deviation.
 - Implemented Z-Score statistical analysis.
@@ -178,8 +162,7 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 - Generated provider-wise anomaly reports.
 - Created anomaly detection visualizations.
 
-**Main File:**
-- `anomaly_detection.py`
+**Main File:** `anomaly_detection.py`
 
 **Techniques Used:**
 - Statistical Analysis
@@ -187,11 +170,9 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 - Z-Score
 - Rolling Average
 
-**Output Folder:**
-- `backend/analytics/anomaly_detection/`
+**Output Folder:** `backend/analytics/anomaly_detection/`
 
-### Day 12: Cloud Cost Forecasting
-
+## Day 12: Cloud Cost Forecasting
 - Analysed historical cloud spending.
 - Implemented 7-day moving averages.
 - Applied Linear Regression for cost forecasting.
@@ -201,18 +182,15 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 - Generated provider-wise forecast summaries.
 - Created forecasting visualizations.
 
-**Main File:**
-- `cloud_cost_forecasting.py`
+**Main File:** `cloud_cost_forecasting.py`
 
 **Algorithms Used:**
 - Moving Average
 - Linear Regression
 
-**Output Folder:**
-- `backend/analytics/forecasting/`
+**Output Folder:** `backend/analytics/forecasting/`
 
-### Day 13: Cloud Cost Optimization Insights
-
+## Day 13: Cloud Cost Optimization Insights
 - Identified expensive cloud services.
 - Detected high-cost cloud resources.
 - Compared AWS, Azure and GCP spending.
@@ -222,26 +200,22 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 - Generated business insights.
 - Created cost optimization visualizations.
 
-**Main File:**
-- `cloud_cost_optimization.py`
+**Main File:** `cloud_cost_optimization.py`
 
-**Output Folder:**
-- `backend/analytics/optimization/`
+**Output Folder:** `backend/analytics/optimization/`
 
 **Note:** Potential savings are illustrative estimates based on assumed savings percentages, not verified or guaranteed cost reductions.
 
-### Day 14: Week 2 Review and Integration
-
-- Review all Week 2 analytics modules.
-- Validate generated reports and datasets.
-- Check cost calculations and data consistency.
-- Verify provider-wise analytics.
-- Integrate analytical outputs.
-- Prepare datasets for future dashboard development.
-- Update project documentation.
+## Day 14: Week 2 Review and Integration
+- Reviewed Week 2 analytics modules.
+- Validated generated reports and datasets.
+- Checked cost calculations and data consistency.
+- Verified provider-wise analytics.
+- Integrated analytical outputs.
+- Prepared datasets for dashboard development.
+- Updated project documentation.
 
 ### Technologies Used
-
 - Python
 - Pandas
 - NumPy
@@ -254,7 +228,6 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 - Git and GitHub
 
 ### Main Analytics Features
-
 1. Daily Cloud Cost Trends
 2. Cloud Cost Allocation
 3. Unit Economics
@@ -263,21 +236,25 @@ The analytics modules use standardized billing data from AWS, Microsoft Azure an
 6. Cloud Cost Optimization Insights
 
 ### Main Output Reports
-
-- `daily_cost_trends.csv`
-- `provider_allocation.csv`
-- `department_allocation.csv`
-- `daily_unit_economics.csv`
-- `provider_unit_economics_summary.csv`
-- `detected_anomalies.csv`
-- `provider_anomaly_summary.csv`
-- `30_day_cost_forecast.csv`
-- `forecast_summary.csv`
-- `expensive_services.csv`
-- `high_cost_resources.csv`
-- `optimization_recommendations.csv`
-- `potential_savings.csv`
-- `business_insights.txt`
+- daily_cost_trends.csv
+- provider_allocation.csv
+- account_allocation.csv
+- department_allocation.csv
+- service_allocation.csv
+- resource_allocation.csv
+- project_allocation.csv
+- environment_allocation.csv
+- daily_unit_economics.csv
+- provider_unit_economics_summary.csv
+- detected_anomalies.csv
+- provider_anomaly_summary.csv
+- 30_day_cost_forecast.csv
+- forecast_summary.csv
+- expensive_services.csv
+- high_cost_resources.csv
+- optimization_recommendations.csv
+- potential_savings.csv
+- business_insights.txt
 
 ### How to Run
 
@@ -299,197 +276,118 @@ python backend/scripts/cloud_cost_forecasting.py
 python backend/scripts/cloud_cost_optimization.py
 ```
 
-### Current Project Status
+---
 
-**Week 2:** Advanced Cloud Cost Analytics
+# Week 3 – Power BI Dashboard Development
 
-**Note:** Week 2 implementation scripts and analytics workflows have been developed. Successful execution and validation of each module should be confirmed before marking all features as completed.
+## Day 15: Power BI Dashboard Integration
 
-
-Week 3 – Power BI Dashboard Development
-
-Day 15: Power BI Dashboard Integration
-
-Project Overview
+### Project Overview
 
 During Day 15, Microsoft Power BI Desktop was used to connect and visualize FinOpsFlow analytical datasets.
 
 The dashboard provides interactive visual insights into cloud spending, provider comparisons, cost allocation, resource usage and unit economics.
 
-Power BI Dashboard Development
+### Power BI Dashboard Development
+- Imported cloud cost analytical datasets.
+- Connected daily cloud cost trend datasets.
+- Configured data types using Power Query.
+- Created relationships between daily cost tables.
+- Built KPI cards and analytical charts.
+- Visualized cloud cost allocation.
+- Created provider-wise cost comparisons.
+- Visualized unit economics metrics.
+- Created resource and project cost analysis charts.
 
-Imported cloud cost analytical datasets.
+### KPI Cards
+1. Total Cloud Cost
 
-Connected daily cloud cost trend datasets.
+### Power BI Graphs Created
 
-Configured data types using Power Query.
+#### A. Cloud Cost Trends and Provider Analysis
+1. Daily Cloud Cost Trend
+2. Provider Cost Comparison
+3. Moving Average Analysis
+4. Cost Growth Analysis
+5. Anomaly Detection Trend (Rolling Z-Score)
+6. Cloud Cost Distribution
 
-Created relationships between daily cost tables.
+#### B. Cloud Cost Allocation Analysis
+7. Department-wise Cost Analysis
+8. Department Cost Contribution
+9. Top 10 Expensive Resources
+10. Service-wise Cloud Cost Analysis
+11. Environment-wise Cloud Cost Analysis
+12. Environment Cost Contribution
+13. Cloud Account Cost Analysis
 
-Built KPI cards and analytical charts.
+#### C. Resource and Project Analysis
+14. Provider-wise Resource Count
+15. Provider-wise Resource Cost Analysis
+16. Project-wise Cloud Cost Analysis
+17. Project Cost Contribution
+18. Cloud Cost by Billing Currency
+19. Total Cloud Resources by Department
 
-Visualized cloud cost allocation.
+#### D. Unit Economics Analysis
+20. Provider-wise Cloud Cost Contribution
+21. Average Cost per Customer by Provider
+22. Average Cost per Transaction by Provider
+23. Average Cost per 1,000 API Requests by Provider
 
-Created provider-wise cost comparisons.
+#### E. Billing Analysis
+24. Total Billing Records by Cloud Provider
 
-Visualized unit economics metrics.
+### Dashboard Summary
+- Total KPI Cards: 1
+- Total Completed Graphs: 24
+- Total Completed Visuals: 25
 
-Created resource and project cost analysis charts.
+### Main Power BI Datasets
+- dashboard_ready_daily_summary.csv
+- daily_cost_trends.csv
+- department_allocation.csv
+- resource_allocation.csv
+- service_allocation.csv
+- environment_allocation.csv
+- account_allocation.csv
+- project_allocation.csv
 
-KPI Cards
+### Power BI Project Folder
 
-Total Cloud Cost
-
-Power BI Graphs Created
-
-A. Cloud Cost Trends and Provider Analysis
-
-Daily Cloud Cost Trend
-
-Provider Cost Comparison
-
-Moving Average Analysis
-
-Cost Growth Analysis
-
-Anomaly Detection Trend (Rolling Z-Score)
-
-Cloud Cost Distribution
-
-B. Cloud Cost Allocation Analysis
-
-Department-wise Cost Analysis
-
-Department Cost Contribution
-
-Top 10 Expensive Resources
-
-Service-wise Cloud Cost Analysis
-
-Environment-wise Cloud Cost Analysis
-
-Environment Cost Contribution
-
-Cloud Account Cost Analysis
-
-C. Resource and Project Analysis
-
-Provider-wise Resource Count
-
-Provider-wise Resource Cost Analysis
-
-Project-wise Cloud Cost Analysis
-
-Project Cost Contribution
-
-Cloud Cost by Billing Currency
-
-Total Cloud Resources by Department
-
-D. Unit Economics Analysis
-
-Provider-wise Cloud Cost Contribution
-
-Average Cost per Customer by Provider
-
-Average Cost per Transaction by Provider
-
-Average Cost per 1,000 API Requests by Provider
-
-E. Billing Analysis
-
-Total Billing Records by Cloud Provider
-
-Dashboard Summary
-
-Total KPI Cards: 1
-
-Total Completed Graphs: 24
-
-Total Completed Visuals: 25
-
-Main Power BI Datasets
-
-dashboard_ready_daily_summary.csv
-
-daily_cost_trends.csv
-
-department_allocation.csv
-
-resource_allocation.csv
-
-service_allocation.csv
-
-environment_allocation.csv
-
-account_allocation.csv
-
-project_allocation.csv
-
-Power BI Project Folder
-
-dashboard/power_bi/
+`dashboard/power_bi/`
 
 Contains the Power BI dashboard project file (.pbix).
 
-Technology Used
+### Technology Used
+- Microsoft Power BI Desktop
+- Power Query
+- Data Modeling
+- Data Visualization
+- DAX / Power BI Aggregations
+- CSV Datasets
 
-Microsoft Power BI Desktop
+---
 
-Power Query
+# Project Technologies
 
-Data Modeling
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Database & SQL | DuckDB, SQL |
+| Data Storage | CSV, Parquet |
+| Statistics | Z-Score, Standard Deviation |
+| Forecasting | Moving Average, Linear Regression |
+| Visualization | Matplotlib, Power BI |
+| Data Transformation | Power Query |
+| Version Control | Git, GitHub |
 
-Data Visualization
+---
 
-DAX / Power BI Aggregations
+# Project Structure
 
-CSV Datasets
-
-Project Technologies
-
-Category
-
-Technologies
-
-Programming
-
-Python
-
-Data Analysis
-
-Pandas, NumPy
-
-Database & SQL
-
-DuckDB, SQL
-
-Data Storage
-
-CSV, Parquet
-
-Statistics
-
-Z-Score, Standard Deviation
-
-Forecasting
-
-Moving Average, Linear Regression
-
-Visualization
-
-Matplotlib, Power BI
-
-Data Transformation
-
-Power Query
-
-Version Control
-
-Git, GitHub
-
-Project Structure
-
+```text
 FinOpsFlow/
 │
 ├── backend/
@@ -513,73 +411,48 @@ FinOpsFlow/
 │
 ├── README.md
 └── requirements.txt
+```
 
-Current Project Status
+---
 
-Week
+# Current Project Status
 
-Project Phase
+| Week | Project Phase | Status |
+|---|---|---|
+| Week 1 | Data Engineering Foundation | Developed |
+| Week 2 | Advanced Cloud Cost Analytics | Developed |
+| Week 3 – Day 15 | Power BI Dashboard Development | 24 Graphs + 1 KPI Card completed |
+| Week 3 – Day 16 | Dashboard Formatting & Professional Design | In Progress |
 
-Status
+---
 
-Week 1
+# Future Development Plans
 
-Data Engineering Foundation
+- Professional Power BI dashboard formatting.
+- Interactive provider and date slicers.
+- Advanced dashboard navigation and drill-through.
+- FastAPI backend development.
+- React frontend development.
+- Backend and frontend integration.
+- Testing and final project documentation.
 
-Developed
+---
 
-Week 2
+# Important Notes
 
-Advanced Cloud Cost Analytics
+- FinOpsFlow uses synthetic cloud billing and business activity datasets.
+- The common billing schema is FOCUS-inspired and is not claimed to be fully FOCUS-compliant.
+- Resource allocation mappings are illustrative.
+- Forecasting outputs are model-based estimates.
+- Optimization savings are illustrative and require real-world validation.
+- Successful execution and validation of each module should be confirmed before treating all outputs as production-ready.
 
-Developed
+---
 
-Week 3 – Day 15
-
-Power BI Dashboard Development
-
-24 Graphs + 1 KPI Card completed
-
-Week 3 – Day 16
-
-Dashboard Formatting & Professional Design
-
-In Progress
-
-Future Development Plans
-
-Professional Power BI dashboard formatting.
-
-Interactive provider and date slicers.
-
-Advanced dashboard navigation and drill-through.
-
-FastAPI backend development.
-
-React frontend development.
-
-Backend and frontend integration.
-
-Testing and final project documentation.
-
-Important Notes
-
-FinOpsFlow uses synthetic cloud billing and business activity datasets.
-
-The common billing schema is FOCUS-inspired and is not claimed to be fully FOCUS-compliant.
-
-Resource allocation mappings are illustrative.
-
-Forecasting outputs are model-based estimates.
-
-Optimization savings are illustrative and require real-world validation.
-
-Successful execution and validation of each module should be confirmed before treating all outputs as production-ready.
-
-Author
+# Author
 
 FinOpsFlow – Cloud Cost Intelligence & Unit Economics Engine
 
-Project Domain: Data Analytics | Cloud FinOps | Business Intelligence | Cloud Cost Optimization
+**Project Domain:** Data Analytics | Cloud FinOps | Business Intelligence | Cloud Cost Optimization
 
-Built Using: Python | SQL | DuckDB | Pandas | Power BI | GitHub
+**Built Using:** Python | SQL | DuckDB | Pandas | Power BI | GitHub
