@@ -304,3 +304,282 @@ python backend/scripts/cloud_cost_optimization.py
 **Week 2:** Advanced Cloud Cost Analytics
 
 **Note:** Week 2 implementation scripts and analytics workflows have been developed. Successful execution and validation of each module should be confirmed before marking all features as completed.
+
+
+Week 3 – Power BI Dashboard Development
+
+Day 15: Power BI Dashboard Integration
+
+Project Overview
+
+During Day 15, Microsoft Power BI Desktop was used to connect and visualize FinOpsFlow analytical datasets.
+
+The dashboard provides interactive visual insights into cloud spending, provider comparisons, cost allocation, resource usage and unit economics.
+
+Power BI Dashboard Development
+
+Imported cloud cost analytical datasets.
+
+Connected daily cloud cost trend datasets.
+
+Configured data types using Power Query.
+
+Created relationships between daily cost tables.
+
+Built KPI cards and analytical charts.
+
+Visualized cloud cost allocation.
+
+Created provider-wise cost comparisons.
+
+Visualized unit economics metrics.
+
+Created resource and project cost analysis charts.
+
+KPI Cards
+
+Total Cloud Cost
+
+Power BI Graphs Created
+
+A. Cloud Cost Trends and Provider Analysis
+
+Daily Cloud Cost Trend
+
+Provider Cost Comparison
+
+Moving Average Analysis
+
+Cost Growth Analysis
+
+Anomaly Detection Trend (Rolling Z-Score)
+
+Cloud Cost Distribution
+
+B. Cloud Cost Allocation Analysis
+
+Department-wise Cost Analysis
+
+Department Cost Contribution
+
+Top 10 Expensive Resources
+
+Service-wise Cloud Cost Analysis
+
+Environment-wise Cloud Cost Analysis
+
+Environment Cost Contribution
+
+Cloud Account Cost Analysis
+
+C. Resource and Project Analysis
+
+Provider-wise Resource Count
+
+Provider-wise Resource Cost Analysis
+
+Project-wise Cloud Cost Analysis
+
+Project Cost Contribution
+
+Cloud Cost by Billing Currency
+
+Total Cloud Resources by Department
+
+D. Unit Economics Analysis
+
+Provider-wise Cloud Cost Contribution
+
+Average Cost per Customer by Provider
+
+Average Cost per Transaction by Provider
+
+Average Cost per 1,000 API Requests by Provider
+
+E. Billing Analysis
+
+Total Billing Records by Cloud Provider
+
+Dashboard Summary
+
+Total KPI Cards: 1
+
+Total Completed Graphs: 24
+
+Total Completed Visuals: 25
+
+Main Power BI Datasets
+
+dashboard_ready_daily_summary.csv
+
+daily_cost_trends.csv
+
+department_allocation.csv
+
+resource_allocation.csv
+
+service_allocation.csv
+
+environment_allocation.csv
+
+account_allocation.csv
+
+project_allocation.csv
+
+Power BI Project Folder
+
+dashboard/power_bi/
+
+Contains the Power BI dashboard project file (.pbix).
+
+Technology Used
+
+Microsoft Power BI Desktop
+
+Power Query
+
+Data Modeling
+
+Data Visualization
+
+DAX / Power BI Aggregations
+
+CSV Datasets
+
+Project Technologies
+
+Category
+
+Technologies
+
+Programming
+
+Python
+
+Data Analysis
+
+Pandas, NumPy
+
+Database & SQL
+
+DuckDB, SQL
+
+Data Storage
+
+CSV, Parquet
+
+Statistics
+
+Z-Score, Standard Deviation
+
+Forecasting
+
+Moving Average, Linear Regression
+
+Visualization
+
+Matplotlib, Power BI
+
+Data Transformation
+
+Power Query
+
+Version Control
+
+Git, GitHub
+
+Project Structure
+
+FinOpsFlow/
+│
+├── backend/
+│   ├── data/
+│   │   ├── raw/
+│   │   └── processed/
+│   │
+│   ├── scripts/
+│   │
+│   └── analytics/
+│       ├── daily_trends/
+│       ├── cost_allocation/
+│       ├── unit_economics/
+│       ├── anomaly_detection/
+│       ├── forecasting/
+│       ├── optimization/
+│       └── integration/
+│
+├── dashboard/
+│   └── power_bi/
+│
+├── README.md
+└── requirements.txt
+
+Current Project Status
+
+Week
+
+Project Phase
+
+Status
+
+Week 1
+
+Data Engineering Foundation
+
+Developed
+
+Week 2
+
+Advanced Cloud Cost Analytics
+
+Developed
+
+Week 3 – Day 15
+
+Power BI Dashboard Development
+
+24 Graphs + 1 KPI Card completed
+
+Week 3 – Day 16
+
+Dashboard Formatting & Professional Design
+
+In Progress
+
+Future Development Plans
+
+Professional Power BI dashboard formatting.
+
+Interactive provider and date slicers.
+
+Advanced dashboard navigation and drill-through.
+
+FastAPI backend development.
+
+React frontend development.
+
+Backend and frontend integration.
+
+Testing and final project documentation.
+
+Important Notes
+
+FinOpsFlow uses synthetic cloud billing and business activity datasets.
+
+The common billing schema is FOCUS-inspired and is not claimed to be fully FOCUS-compliant.
+
+Resource allocation mappings are illustrative.
+
+Forecasting outputs are model-based estimates.
+
+Optimization savings are illustrative and require real-world validation.
+
+Successful execution and validation of each module should be confirmed before treating all outputs as production-ready.
+
+Author
+
+FinOpsFlow – Cloud Cost Intelligence & Unit Economics Engine
+
+Project Domain: Data Analytics | Cloud FinOps | Business Intelligence | Cloud Cost Optimization
+
+Built Using: Python | SQL | DuckDB | Pandas | Power BI | GitHub
