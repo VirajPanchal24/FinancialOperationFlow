@@ -456,3 +456,183 @@ FinOpsFlow – Cloud Cost Intelligence & Unit Economics Engine
 **Project Domain:** Data Analytics | Cloud FinOps | Business Intelligence | Cloud Cost Optimization
 
 **Built Using:** Python | SQL | DuckDB | Pandas | Power BI | GitHub
+
+
+# Day 16 – Power BI Dashboard Formatting & Professional Design
+
+## Project: FinOpsFlow
+**Cloud Cost Intelligence & Unit Economics Engine**
+
+## Day 16 Overview
+
+Day 16 focused on designing, formatting, and organizing the FinOpsFlow Power BI dashboard into three professional dashboard pages.
+
+The objective was to create a clean, interactive, and easy-to-understand dashboard to analyze cloud spending, cost allocation, unit economics, and cloud cost anomalies across AWS, Microsoft Azure, and Google Cloud Platform (GCP).
+
+---
+
+## Page 1 – Cloud Cost Overview
+
+Created and formatted the main cloud cost overview dashboard.
+
+### KPI Card
+- Total Cloud Cost
+
+### Charts Created
+1. Daily Cloud Cost Trend
+2. Cloud Cost Comparison by Provider
+3. 7-Day Moving Average Cloud Cost
+4. Average Daily Cloud Cost Growth (%)
+5. Cloud Cost Anomaly Detection (Rolling Z-Score)
+6. Cloud Cost Distribution by Provider
+
+### Formatting and Design
+- Dashboard title and KPI card formatting.
+- Six main charts arranged in two columns and three rows.
+- White chart backgrounds.
+- Subtle light-grey chart borders.
+- Consistent chart titles and tooltips.
+- Provider-specific colours:
+  - AWS – Orange
+  - Azure – Blue
+  - GCP – Green
+- Consistent spacing and alignment.
+
+---
+
+## Page 2 – Cost Allocation Analysis
+
+Created a dedicated dashboard to analyze cloud spending across different business dimensions.
+
+### Charts Created
+1. Department-wise Cloud Cost Analysis
+2. Department-wise Cost Contribution (%)
+3. Top 10 Most Expensive Cloud Resources
+4. Service-wise Cloud Cost Analysis
+5. Environment-wise Cloud Cost Analysis
+6. Environment-wise Cost Contribution (%)
+7. Cloud Account Cost Analysis by Provider
+8. Total Unique Cloud Resources by Provider
+9. Provider-wise Resource Cost Analysis
+10. Project-wise Cloud Cost Analysis
+11. Project-wise Cost Contribution (%)
+
+### Formatting and Design
+- Dashboard title formatting.
+- Charts arranged in two columns.
+- Consistent chart dimensions and spacing.
+- White chart backgrounds.
+- Subtle light-grey borders.
+- Consistent title font, colour, and alignment.
+- Readable data labels and percentage labels.
+
+---
+
+## Page 3 – Unit Economics & Anomaly Analysis
+
+Created a dedicated dashboard to understand cloud spending in relation to business activities and identify unusual cost patterns.
+
+### KPI Cards Created
+1. Average Cost per Customer
+2. Average Cost per Transaction
+3. Average Cost per 1,000 API Requests
+4. Total Cloud Billing Records
+
+### Charts Created
+1. Average Cost per Customer by Provider
+2. Average Cost per Transaction by Provider
+3. Average Cost per 1,000 API Requests by Provider
+4. Daily Cost per Customer Trend
+5. Cloud Cost Anomaly Detection by Provider
+6. Average Anomaly Z-Score by Provider
+7. Daily Cost per Transaction Trend
+8. Daily Cost per 1,000 API Requests Trend
+
+### Formatting and Design
+- Four KPI cards arranged in one horizontal row.
+- Eight charts arranged in two columns and four rows.
+- White chart backgrounds.
+- Subtle light-grey borders.
+- Consistent chart title formatting.
+- Provider-specific colours.
+- Readable data labels and axes.
+
+---
+
+## Dashboard Design Standards
+
+Applied consistent formatting across all three dashboard pages.
+
+| Design Element | Formatting |
+|---|---|
+| Page Size | 16:9 Widescreen |
+| Page Background | Light Grey (#F3F6FA) |
+| Chart Background | White (#FFFFFF) |
+| Chart Border | Light Grey (#D9E1EA) |
+| Title Colour | Dark Navy (#183B66) |
+| Title Font | Segoe UI |
+| Title Alignment | Center |
+| Title Weight | Bold |
+| AWS | Orange (#FF9900) |
+| Azure | Blue (#0078D4) |
+| GCP | Green (#34A853) |
+
+## Dashboard Navigation
+
+Created a page navigator to move between:
+- Cloud Cost Overview
+- Cost Allocation Analysis
+- Unit Economics & Anomaly Analysis
+
+Verified navigation between the dashboard pages.
+
+## Day 16 – Final Project Statistics
+
+| Component | Completed |
+|---|---:|
+| Dashboard Pages | 3 |
+| KPI Cards | 5 |
+| Charts | 25 |
+| Total Visuals | 30 |
+
+## Technologies Used
+
+- Microsoft Power BI Desktop
+- Power Query
+- CSV datasets
+- Power BI Visualizations
+- Data Modeling
+- Data Aggregation
+
+## Key Outcomes
+
+- Designed a three-page Power BI cloud cost analytics dashboard.
+- Presented cloud spending across AWS, Azure, and GCP.
+- Visualized department-wise, project-wise, service-wise, and resource-wise costs.
+- Analyzed customer, transaction, and API request unit economics.
+- Visualized rolling Z-scores for cloud cost anomaly analysis.
+- Applied consistent professional formatting across all dashboard pages.
+- Organized dashboard navigation for easier report usage.
+
+## Project Status
+
+| Week / Day | Status |
+|---|---|
+| Week 1 – Data Engineering Foundation | Completed |
+| Week 2 – Advanced Cloud Cost Analytics | Developed |
+| Day 15 – Power BI Dashboard Integration | Completed |
+| Day 16 – Dashboard Formatting & Professional Design | Completed |
+
+## Important Notes
+
+- The project uses synthetic AWS, Azure, and GCP billing datasets.
+- Cost allocation mappings are illustrative.
+- The standardized billing structure is FOCUS-inspired and is not full official FOCUS compliance.
+- Cost per customer represents cost per active customer-day based on the daily activity dataset.
+- Rolling Z-Score is an anomaly indicator and does not independently confirm an anomaly.
+
+---
+
+**Project Name:** FinOpsFlow  
+**Project Domain:** FinOps / Cloud Cost Analytics / Data Analytics  
+**Dashboard Tool:** Microsoft Power BI Desktop
