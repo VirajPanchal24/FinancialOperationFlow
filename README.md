@@ -636,3 +636,160 @@ Verified navigation between the dashboard pages.
 **Project Name:** FinOpsFlow  
 **Project Domain:** FinOps / Cloud Cost Analytics / Data Analytics  
 **Dashboard Tool:** Microsoft Power BI Desktop
+
+
+# FinOpsFlow
+## Cloud Cost Intelligence & Unit Economics Engine
+
+# Day 17 – Power BI Dashboard Validation & Review
+
+## Overview
+Day 17 focused on validating and reviewing the FinOpsFlow Power BI Dashboard developed during Day 15 and Day 16.
+
+The objective was to verify dashboard visuals, KPI cards, chart tooltips, page navigation, chart interactions, and report saving.
+
+## 1. Dashboard Pages Validated
+
+### Page 1 – Cloud Cost Overview
+Validated the main cloud cost dashboard.
+
+**KPI Card:**
+- Total Cloud Cost
+
+**Charts Validated:**
+1. Daily Cloud Cost Trend
+2. Cloud Cost Comparison by Provider
+3. 7-Day Moving Average Cloud Cost
+4. Average Daily Cloud Cost Growth (%)
+5. Cloud Cost Anomaly Detection (Rolling Z-Score)
+6. Cloud Cost Distribution by Provider
+
+**Validation:**
+- All six main charts visible.
+- Chart tooltips checked.
+- AWS, Azure and GCP provider values checked.
+- Total Cloud Cost KPI checked.
+- No blank charts or visible errors reported.
+
+### Page 2 – Cost Allocation Analysis
+
+Validated all 11 charts.
+
+**Charts Validated:**
+1. Department-wise Cloud Cost Analysis
+2. Department Cost Contribution
+3. Top 10 Expensive Resources
+4. Service-wise Cloud Cost Analysis
+5. Environment-wise Cloud Cost Analysis
+6. Environment Cost Contribution
+7. Cloud Account Cost Analysis
+8. Provider-wise Resource Count
+9. Provider-wise Resource Cost Analysis
+10. Project-wise Cloud Cost Analysis
+11. Project Cost Contribution
+
+**Validation:**
+- All 11 charts visible.
+- Department-wise costs checked.
+- Resource costs and Top 10 resources checked.
+- Service-wise provider costs checked.
+- Environment and project contributions checked.
+- Account-wise cost information checked.
+- Chart tooltips validated.
+
+### Page 3 – Unit Economics & Anomaly Analysis
+
+Validated all four KPI cards and eight charts.
+
+**KPI Cards:**
+1. Average Cost per Customer
+2. Average Cost per Transaction
+3. Average Cost per 1,000 API Requests
+4. Total Cloud Billing Records
+
+**Charts Validated:**
+1. Average Cost per Customer by Provider
+2. Average Cost per Transaction by Provider
+3. Average Cost per 1,000 API Requests by Provider
+4. Daily Cost per Customer Trend
+5. Cloud Cost Anomaly Detection by Provider
+6. Average Anomaly Z-Score by Provider
+7. Daily Cost per Transaction Trend
+8. Daily Cost per 1,000 API Requests Trend
+
+**Validation:**
+- All four KPI cards visible.
+- All eight charts visible.
+- AWS, Azure and GCP values checked.
+- Daily trend chart tooltips checked.
+- Anomaly Z-Score values checked.
+
+**Metric Note:** Cost per Customer represents cost per active customer-day, not cost per unique monthly customer.
+
+## 2. Dashboard Navigation Testing
+
+Tested navigation between:
+- Cloud Cost Overview
+- Cost Allocation Analysis
+- Unit Economics & Anomaly Analysis
+
+All three pages opened successfully.
+
+## 3. Chart Interaction Testing
+
+Tested provider selection using the AWS column in the Cloud Cost Comparison chart.
+
+- AWS selection tested.
+- Other chart interactions checked.
+- Selection clearing tested.
+
+## 4. Final Report Saving
+
+- Power BI report saved successfully.
+- No save error reported.
+
+## 5. Dashboard Validation Summary
+
+| Component | Validated |
+|---|---:|
+| Dashboard Pages | 3 |
+| KPI Cards | 5 |
+| Main Dashboard Charts | 25 |
+| Total Visuals | 30 |
+| Page Navigation | Tested |
+| Chart Interactions | Tested |
+| Report Saving | Completed |
+
+## 6. Technologies Used
+
+- Microsoft Power BI Desktop
+- Power Query
+- CSV Datasets
+- Data Visualization
+- Data Modeling
+- KPI Analysis
+- Cloud Cost Analytics
+
+## 7. Key Learning Outcomes
+
+- Learned how to validate Power BI dashboard visuals.
+- Checked chart tooltips and KPI cards.
+- Validated cloud provider comparisons.
+- Reviewed department, project and resource cost analysis.
+- Tested dashboard page navigation.
+- Tested chart interactions and cross-filtering.
+- Performed final dashboard review and saved the report.
+
+## Project Progress
+
+- Week 1 – Data Engineering Foundation
+- Week 2 – Advanced Cloud Cost Analytics
+- Day 15 – Power BI Dashboard Development
+- Day 16 – Dashboard Formatting & Professional Design
+- Day 17 – Dashboard Validation & Review
+
+**Status: Day 17 Completed**
+
+---
+
+*Note: This project uses synthetic cloud billing and business activity datasets. Dashboard validation confirms the tested visuals and interactions, not independent reconciliation of every financial calculation against real cloud-provider invoices.*
